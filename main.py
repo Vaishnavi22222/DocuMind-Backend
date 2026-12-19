@@ -48,14 +48,6 @@ class SearchRequest(BaseModel):
 def home():
     return {"message": "Welcome to DocuMind API"}
 
-
-@app.get("/health")
-def health_check():
-    return {"status": "healthy"}
-
-
-
-
 @app.post("/upload-pdf")
 def upload_pdf(file: UploadFile = File(...)):
 
