@@ -299,4 +299,4 @@ Configure the following environment variables in Render:
 
 ## Author
 
-Developed as an AI-assisted Android and Python backend project to explore Retrieval-Augmented Generation, vector embeddings, and document-based question answering.
+**Vaishnavi Desai**
